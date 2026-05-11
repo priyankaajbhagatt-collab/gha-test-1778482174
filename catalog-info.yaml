@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gha-test-1778482174
+  description: GHA path test
+  annotations:
+    github.com/project-slug: priyankaajbhagatt-collab/gha-test-1778482174
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - java
+    - spring-boot
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
+  system: commerce-orderas
